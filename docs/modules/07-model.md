@@ -26,6 +26,8 @@ export default class FilterPresenter {
     this.#filterContainer = filterContainer;
 ```
 
+В снимке после PR №10 `PointsModel` хранит массив событий. Изменение и удаление находят запись по идентификатору, поэтому выбранная сортировка не определяет, какая запись изменится. Фильтр влияет на отображаемую выборку, а при его смене доска возвращает сортировку Day. На этом этапе CRUD работает с массивом в памяти. Асинхронная синхронизация с сервером появляется на следующем этапе. [Модель после PR №10](https://github.com/zarram89/htmlacademy-js-02-bigtrip/blob/63d00b5/src/model/points-model.js) · [Презентер доски после PR №10](https://github.com/zarram89/htmlacademy-js-02-bigtrip/blob/63d00b5/src/presenter/board-presenter.js)
+
 ## Ретроспективное обоснование
 
 Выделение операций над набором событий упрощает синхронизацию доски с выбранным фильтром.
@@ -39,6 +41,8 @@ export default class FilterPresenter {
 - [PR №10](https://github.com/zarram89/htmlacademy-js-02-bigtrip/pull/10/files) · `module7-task1` · [HEAD PR](https://github.com/zarram89/htmlacademy-js-02-bigtrip/commit/e69c980) · [коммит интеграции](https://github.com/zarram89/htmlacademy-js-02-bigtrip/commit/63d00b5)
 
 ## Оригинальные учебные задания
+
+Первый раздел 7.10 описывает задание, второй фиксирует реализацию. Оба заголовка сохранены по исходному README.
 
 [Задания 7.10 и конспекты](https://github.com/zarram89/htmlacademy-js-02-bigtrip/blob/643c181a0173dd17446b5b7a7d67373fe2eb76c9/Readme.md#L515-L601) · [Полная локальная копия](../course/original-readme.md)
 

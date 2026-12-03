@@ -17,6 +17,8 @@
   }
 ```
 
+Три GET загружают события, места и дополнительные предложения. Адаптер модели преобразует имена полей, например `base_price` в `basePrice`. В итоговом снимке модель меняет массив событий после ответа сервера. Презентер доски блокирует интерфейс на время операции, разблокирует его в `finally` и после успеха запрашивает обновление сводки и фильтров. Презентер точки восстанавливает состояние формы при ошибке записи. [Запуск](https://github.com/zarram89/htmlacademy-js-02-bigtrip/blob/643c181a0173dd17446b5b7a7d67373fe2eb76c9/src/main.js) · [Модель](https://github.com/zarram89/htmlacademy-js-02-bigtrip/blob/643c181a0173dd17446b5b7a7d67373fe2eb76c9/src/model/points-model.js) · [Доска](https://github.com/zarram89/htmlacademy-js-02-bigtrip/blob/643c181a0173dd17446b5b7a7d67373fe2eb76c9/src/presenter/board-presenter.js) · [Презентер точки](https://github.com/zarram89/htmlacademy-js-02-bigtrip/blob/643c181a0173dd17446b5b7a7d67373fe2eb76c9/src/presenter/point-presenter.js)
+
 ## Ретроспективное обоснование
 
 Сетевой адаптер концентрирует преобразование формата API, а отдельная сводка переиспользует состояние маршрута.
@@ -32,6 +34,8 @@
 - [PR №13](https://github.com/zarram89/htmlacademy-js-02-bigtrip/pull/13/files) · `module8-task3` · [HEAD PR](https://github.com/zarram89/htmlacademy-js-02-bigtrip/commit/d1d6a34) · [коммит интеграции](https://github.com/zarram89/htmlacademy-js-02-bigtrip/commit/723fb89)
 
 ## Оригинальные учебные задания
+
+В 8.8 и 8.9 за формулировками заданий следуют заметки о реализации с повторной нумерацией. Уровни, текст и порядок заголовков сохранены по исходному README.
 
 [Задания 8.8–8.10 и конспекты](https://github.com/zarram89/htmlacademy-js-02-bigtrip/blob/643c181a0173dd17446b5b7a7d67373fe2eb76c9/Readme.md#L602-L772) · [Полная локальная копия](../course/original-readme.md)
 

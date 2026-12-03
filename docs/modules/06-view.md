@@ -17,6 +17,8 @@ function humanizeDate(date) {
 
 ```
 
+На этапе PR №8–9 форма наследует `AbstractStatefulView`. При выборе другого пункта назначения или типа события она обновляет состояние формы, а базовый класс заменяет DOM-элемент. `_restoreHandlers` восстанавливает обработчики, и форма заново подключает Flatpickr к полям дат. `humanizeDate` форматирует дату для отображения. Это позволяет менять видимые поля в открытой форме до отправки события. [Форма после PR №9](https://github.com/zarram89/htmlacademy-js-02-bigtrip/blob/ddc0793/src/view/edit-point-view.js) · [Базовое представление](https://github.com/zarram89/htmlacademy-js-02-bigtrip/blob/643c181a0173dd17446b5b7a7d67373fe2eb76c9/src/framework/view/abstract-stateful-view.js)
+
 ## Ретроспективное обоснование
 
 Черновик формы позволяет обновлять связанные поля до сохранения события.
@@ -31,6 +33,8 @@ function humanizeDate(date) {
 - [PR №9](https://github.com/zarram89/htmlacademy-js-02-bigtrip/pull/9/files) · `module6-task2` · [HEAD PR](https://github.com/zarram89/htmlacademy-js-02-bigtrip/commit/1246af1) · [коммит интеграции](https://github.com/zarram89/htmlacademy-js-02-bigtrip/commit/ddc0793)
 
 ## Оригинальные учебные задания
+
+Под первым заголовком 6.8 приведено задание, под вторым — заметки о реализации. Нумерация и текст заголовков сохранены по исходному README.
 
 [Задания 6.8–6.9 и конспекты](https://github.com/zarram89/htmlacademy-js-02-bigtrip/blob/643c181a0173dd17446b5b7a7d67373fe2eb76c9/Readme.md#L454-L514) · [Полная локальная копия](../course/original-readme.md)
 

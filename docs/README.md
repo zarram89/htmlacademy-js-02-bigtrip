@@ -17,8 +17,8 @@
 
 PR №1 и №2 используют одно имя ветки. В первой родительской линии оригинального `main` этап SPA представлен коммитом `479638f`, указанным GitHub для PR №2. Для каждого PR сохранены отдельные ссылки на изменения и его HEAD. Нумерация этапов следует нумерации курса, где между заданиями 2 и 4 в оригинальном README отсутствует самостоятельный блок 3.
 
-## Подготовленные GitHub About и Topics
+## GitHub About и Topics
 
-Описание — «Планировщик путешествий на JavaScript с архитектурой MVP и REST API. Учебный проект HTML Academy».
+Описание — «Big Trip — учебное SPA для планирования путешествий, управления маршрутами и расчёта стоимости поездки. JavaScript, MVP и REST API. Проект HTML Academy.».
 
 Topics — `javascript`, `vanilla-javascript`, `mvp`, `webpack`, `babel`, `rest-api`, `dayjs`, `flatpickr`, `frontend`, `spa`, `html-academy`.
